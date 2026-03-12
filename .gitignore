@@ -31,4 +31,11 @@ ENV/
 .idea/
 .vscode/
 *.swp
-*.swo 
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+pco_mcp/*
+.claude/*
+*.json
